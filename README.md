@@ -32,19 +32,20 @@
 ## 🤖 Machines
 
 <p>
+<a href="https://github.com/yousifsani/cad-models/tree/main/robot-arm"><img src="assets/machine-cad-models-robot-arm.svg" alt="Robot arm rear view, 7 parts" width="270"></a>
 <a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/rover"><img src="assets/machine-yusyn-cad-files-rover.svg" alt="Rover, 31 parts" width="270"></a>
 <a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/robot-arm"><img src="assets/machine-yusyn-cad-files-robot-arm.svg" alt="Robot arm, 25 parts" width="270"></a>
 <a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/plotter"><img src="assets/machine-yusyn-cad-files-plotter.svg" alt="XY plotter, 28 parts" width="270"></a>
 <a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/tracked-robot"><img src="assets/machine-yusyn-cad-files-tracked-robot.svg" alt="Tracked robot, 24 parts" width="270"></a>
 <a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/indexer"><img src="assets/machine-yusyn-cad-files-indexer.svg" alt="Indexing table, 21 parts" width="270"></a>
-<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/scara"><img src="assets/machine-yusyn-cad-files-scara.svg" alt="SCARA robot, 20 parts" width="270"></a>
 </p>
 
 <details>
-<summary><b>Show 13 more</b></summary>
+<summary><b>Show 14 more</b></summary>
 <br>
 
 <p>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/scara"><img src="assets/machine-yusyn-cad-files-scara.svg" alt="SCARA robot, 20 parts" width="270"></a>
 <a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/scissor-lift"><img src="assets/machine-yusyn-cad-files-scissor-lift.svg" alt="Scissor lift, 20 parts" width="270"></a>
 <a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/delta"><img src="assets/machine-yusyn-cad-files-delta.svg" alt="Delta robot, 19 parts" width="270"></a>
 <a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/quadcopter"><img src="assets/machine-yusyn-cad-files-quadcopter.svg" alt="Quadcopter, 19 parts" width="270"></a>
@@ -69,11 +70,11 @@
 ## 📦 Repositories
 
 <p>
+<a href="https://github.com/yousifsani/cad-models"><img src="assets/repo-cad-models.svg" alt="cad-models: My CAD designs for robotics and mechatronics projects." width="408"></a>
 <a href="https://github.com/yousifsani/yusyn-cad-files"><img src="assets/repo-yusyn-cad-files.svg" alt="yusyn-cad-files: SOLIDWORKS CAD files with full details: laser-cut rover assembly and 18 reference parts" width="408"></a>
-<a href="https://github.com/yousifsani/yousifsani.github.io"><img src="assets/repo-yousifsani-github-io.svg" alt="yousifsani.github.io: My portfolio site: robotics, CAD and computer vision projects." width="408"></a>
-<a href="https://github.com/yousifsani/cad-models"><img src="assets/repo-cad-models.svg" alt="cad-models: A collection of my CAD designs for robotics and mechatronics projects." width="408"></a>
 <a href="https://github.com/yousifsani/basic-python-projects"><img src="assets/repo-basic-python-projects.svg" alt="basic-python-projects: A collection of simple, fun, and beginner-friendly games built using Python. These projects are great for learning the basics of programming, game logic, and improving coding skills." width="408"></a>
-<a href="https://github.com/yousifsani/python_libraries"><img src="assets/repo-python-libraries.svg" alt="python_libraries: NumPy practice notebooks." width="408"></a>
+<a href="https://github.com/yousifsani/yousifsani.github.io"><img src="assets/repo-yousifsani-github-io.svg" alt="yousifsani.github.io: My portfolio site: robotics, CAD and computer vision projects." width="408"></a>
+<a href="https://github.com/yousifsani/python_libraries"><img src="assets/repo-python-libraries.svg" alt="python_libraries: NumPy, pandas and Matplotlib notebooks with worked examples." width="408"></a>
 </p>
 <!-- /AUTO:repos -->
 
