@@ -395,29 +395,87 @@ def activity(days, mobile):
     return svg(w, round(h), alt, out, css), alt
 
 
-def toolbox(mobile):
-    w, pad = (420, 28) if mobile else (840, 40)
-    y, out = 30, ""
-    for i, (group, tools) in enumerate(CFG["toolbox"].items()):
-        if i:
-            out += f'<path d="M{pad} {y}H{w - pad}" stroke="{LINE}"/>'
-            y += 16
-        if mobile:
-            out += text(pad, y + 18, group, 18, ORANGE, 700)
-            y += 32
-        else:
-            out += text(pad, y + 23, group, 18, ORANGE, 700)
-        left = pad if mobile else 200
-        x = left
-        for t in tools:
-            tw = width(t, 17) + 26
-            if x + tw > w - pad:
-                x, y = left, y + 44
-            out += f'<path d="M{x:.1f} {y}h{tw - 9:.1f}l9 9v25h{-tw:.1f}z" fill="{PANEL}" stroke="{LINE}"/>'
-            out += text(x + 13, y + 23, t, 17)
-            x += tw + 9
-        y += 50
-    return svg(w, y + 12, "Toolbox: " + "; ".join(f"{g}: {', '.join(t)}" for g, t in CFG["toolbox"].items()), out)
+def robot(repos, mobile):
+    """A robot coder. It types, blinks, loses a bolt, and says the lines in profile.json."""
+    lines = ([f"Now building: {repos[0]['name']}"] if repos else []) + CFG["robot_says"]
+    n, each = len(lines), 4.5
+    loop, share = n * each, 100 / n
+    w, h = (420, 500) if mobile else (840, 300)
+    sx, sy, sw, sh = (24, 24, 372, 170) if mobile else (356, 40, 444, 200)
+    size, room = (25, 316) if mobile else (30, 384)
+    css = (f"@keyframes say{{0%,{share - .01:.2f}%{{opacity:1}}{share:.2f}%,100%{{opacity:0}}}}"
+           f"@keyframes type{{0%{{transform:translateX(0)}}{share * .4:.2f}%,100%{{transform:translateX({sw}px)}}}}"
+           f".m{{opacity:0;animation:say {loop}s step-end infinite}}.m0{{opacity:1}}"
+           f".t{{transform:translateX({sw}px);animation:type {loop}s steps({n * 26}) infinite}}"
+           "@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}"
+           ".eye{animation:blink 3.4s infinite;transform-box:fill-box;transform-origin:center}"
+           "@keyframes tap{50%{transform:translateY(-9px)}}.l{animation:tap .26s infinite}.q{animation:tap .26s .13s infinite}"
+           "@keyframes nod{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}"
+           ".head{animation:nod 1.1s ease-in-out infinite;transform-origin:130px 128px}"
+           "@keyframes pop{0%,60%{transform:translate(0,0)}64%{transform:translate(26px,-46px) rotate(200deg)}"
+           "68%{transform:translate(48px,-30px) rotate(400deg)}75%{transform:translate(78px,170px) rotate(800deg);opacity:1}"
+           "76%,97%{transform:translate(78px,170px);opacity:0}98%,100%{transform:translate(0,0);opacity:1}}"
+           ".bolt{animation:pop 9s linear infinite;transform-box:fill-box;transform-origin:center}"
+           "@keyframes steam{from{transform:translateY(6px);opacity:0}40%{opacity:.7}to{transform:translateY(-14px);opacity:0}}"
+           ".st{opacity:.5;animation:steam 2s linear infinite}@keyframes cur{50%{opacity:0}}.cur{animation:cur .9s step-end infinite}")
+    out = (f'<rect x="{sx}" y="{sy}" width="{sw}" height="{sh}" rx="12" fill="{PANEL}" stroke="{LINE}" stroke-width="2"/>'
+           f'<clipPath id="scr"><rect x="{sx + 2}" y="{sy + 2}" width="{sw - 4}" height="{sh - 4}" rx="10"/></clipPath>')
+    out += (f'<path d="M{sx + 60} {sy + sh - 1}l-22 26l54 -26z" fill="{PANEL}"/>' if mobile
+            else f'<path d="M{sx + 1} {sy + 60}l-34 20l34 14z" fill="{PANEL}"/>')
+    out += '<g clip-path="url(#scr)">'
+    for i, line in enumerate(lines):
+        rows = wrap(line, size, room, 3)
+        delay = f"animation-delay:{i * each}s"
+        top = sy + sh / 2 - (len(rows) - 1) * size * .65 + size * .33
+        out += f'<g class="m{" m0" if i == 0 else ""}" style="{delay}">'
+        for k, row in enumerate(rows):
+            out += text(sx + 28, top + k * size * 1.3, row, size, ORANGE if i == 0 and repos else TEXT, 700)
+        out += f'<rect class="t" x="{sx + 24}" y="{sy + 4}" width="{sw}" height="{sh - 8}" fill="{PANEL}" style="{delay}"/></g>'
+    out += f'<rect class="cur" x="{sx + 28}" y="{sy + sh - 30}" width="16" height="4" fill="{ORANGE}"/></g>'
+    eye = lambda x: f'<rect class="eye" x="{x}" y="78" width="16" height="22" rx="7" fill="{ORANGE}"/>'
+    bot = (f'<path d="M20 262H330" stroke="{LINE}" stroke-width="4" stroke-linecap="round"/>'
+           f'<rect x="84" y="134" width="92" height="100" rx="18" fill="{ORANGE}"/><path d="M150 134h8a18 18 0 0 1 18 18v64a18 18 0 0 1-18 18h-8z" fill="{DEEP}"/>'
+           '<circle cx="118" cy="160" r="6" fill="#4b93d1"/><circle cx="136" cy="160" r="6" fill="#e4e8ea"/>'
+           '<g class="head"><rect x="122" y="120" width="16" height="18" fill="#6d7b83"/>'
+           '<path d="M130 48V28" stroke="#6d7b83" stroke-width="4"/><circle cx="130" cy="24" r="7" fill="#4b93d1"/>'
+           '<rect x="72" y="46" width="116" height="80" rx="22" fill="#e4e8ea"/>'
+           '<rect x="84" y="60" width="92" height="54" rx="16" fill="#12181b"/>' + eye(102) + eye(142) +
+           '<rect x="62" y="74" width="12" height="26" rx="5" fill="#93a3ab"/>'
+           '<g class="bolt"><path d="M188 78h10v18h-10z" fill="#93a3ab"/><path d="M198 72h8v30h-8z" fill="#c9d1d5"/></g></g>'
+           f'<path class="l" d="M88 170L64 214L104 236" fill="none" stroke="#c9d1d5" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>'
+           f'<path class="q" d="M172 170L196 214L156 236" fill="none" stroke="#c9d1d5" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>'
+           '<path d="M72 200h116l8 58H64z" fill="#3a444a"/><circle cx="130" cy="228" r="8" fill="#93a3ab"/><rect x="52" y="256" width="156" height="7" rx="3" fill="#6d7b83"/>'
+           '<path d="M236 226h34v30a5 5 0 0 1-5 5h-24a5 5 0 0 1-5-5z" fill="#4b93d1"/><path d="M270 233h6a8 8 0 0 1 0 17h-6" fill="none" stroke="#4b93d1" stroke-width="5"/>'
+           '<g fill="none" stroke="#93a3ab" stroke-width="3" stroke-linecap="round"><path class="st" d="M246 216q-5-7 0-13t0-13"/><path class="st" style="animation-delay:1s" d="M260 216q-5-7 0-13t0-13"/></g>')
+    out += f'<g transform="translate({40 if mobile else 14} {214 if mobile else 14})">{bot}</g>'
+    return svg(w, h, "A robot typing on a laptop. It says: " + " / ".join(lines), out, css)
+
+
+def duck_chase():
+    """A rubber duck chases the rover across the page, then the rover chases it back."""
+    css = ("@keyframes go{0%{transform:translateX(-330px)}48%,100%{transform:translateX(880px)}}"
+           "@keyframes back{0%,52%{transform:translateX(880px)}100%{transform:translateX(-330px)}}"
+           ".go{transform:translateX(260px);animation:go 14s linear infinite}.back{transform:translateX(880px);animation:back 14s linear infinite}"
+           "@keyframes sp{to{transform:rotate(360deg)}}.sp{animation:sp .7s linear infinite}"
+           "@keyframes hop{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-15px) rotate(7deg)}}"
+           ".hop{animation:hop .42s ease-in-out infinite;transform-origin:35px 90px}"
+           "@keyframes shake{50%{transform:translateY(-2.5px)}}.sh{animation:shake .18s infinite}")
+    wheel = lambda x: (f'<g transform="translate({x} 82)"><circle r="19" fill="#262d31" stroke="#4c575e" stroke-width="3"/>'
+                       '<g class="sp"><circle r="11" fill="#e4e8ea"/><path d="M-11 0H11M0-11V11" stroke="#6d7b83" stroke-width="3"/></g>'
+                       f'<circle r="4" fill="{ORANGE}"/></g>')
+    rover = (f'<g class="sh"><path d="M4 34h74v14h48l10 12v18H4z" fill="{ORANGE}"/><path d="M4 66h132v12H4z" fill="{DEEP}"/>'
+             '<path d="M10 28h62v8H10z" fill="#e4e8ea"/><path d="M98 34h8v16h-8z" fill="#6d7b83"/>'
+             f'<rect x="84" y="12" width="44" height="26" rx="4" fill="{ORANGE}"/><circle cx="121" cy="25" r="9" fill="#12181b"/><circle cx="123" cy="23" r="3" fill="#4b93d1"/></g>'
+             + wheel(28) + wheel(112))
+    duck = ('<g class="hop"><path d="M4 60q-2-12 6-10q10 10 26 4h22q14 4 12 20q-4 24-34 24T4 60z" fill="#ffd23f"/>'
+            '<circle cx="50" cy="38" r="20" fill="#ffd23f"/><path d="M66 36l20 4q-4 11-20 9z" fill="#ff7a1a"/>'
+            '<circle cx="56" cy="32" r="4" fill="#12181b"/><path d="M47 22l14 4" stroke="#12181b" stroke-width="3" stroke-linecap="round"/>'
+            '<path d="M18 70q14 14 30-2" fill="none" stroke="#e0ac12" stroke-width="4" stroke-linecap="round"/></g>')
+    flip = lambda s, x, w: f'<g transform="translate({x + w} 0) scale(-1 1)">{s}</g>'
+    body = (f'<path d="M0 121H840" stroke="{LINE}" stroke-width="2"/><g transform="translate(0 19)">'
+            f'<g class="go">{duck}<g transform="translate(170 0)">{rover}</g></g>'
+            f'<g class="back">{flip(duck, 0, 90)}{flip(rover, 160, 140)}</g></g>')
+    return svg(840, 140, "A rubber duck chases a rover, then the rover chases the duck back", body, css)
 
 
 def machine_card(m, jpeg):
@@ -530,7 +588,9 @@ def main():
     for suffix, mobile in (("", False), ("-mobile", True)):
         write(f"hero{suffix}.svg", hero(repos, machines, mobile))
         write(f"build-log{suffix}.svg", build_log(repos, machines, commits, mobile))
-        write(f"toolbox{suffix}.svg", toolbox(mobile))
+        write(f"robot{suffix}.svg", robot(repos, mobile))
+
+    write("duck-chase.svg", duck_chase())
 
     version = hashlib.sha1(Path(__file__).read_bytes()).hexdigest()[:8]
     cards = []
@@ -554,20 +614,20 @@ def main():
     sections = {}
     n = CFG["machines_shown"]
     if cards:
-        block = f"## Machines\n\n{grid(cards[:n], 270)}"
+        block = f"## 🤖 Machines\n\n{grid(cards[:n], 270)}"
         if cards[n:]:
             block += (f"\n\n<details>\n<summary><b>Show {len(cards) - n} more</b></summary>\n<br>\n\n"
                       f"{grid(cards[n:], 270)}\n\n</details>")
         sections["machines"] = block
     else:
         sections["machines"] = ""
-    sections["repos"] = f"## Repositories\n\n{grid(repo_cells, 408)}" if repo_cells else ""
+    sections["repos"] = f"## 📦 Repositories\n\n{grid(repo_cells, 408)}" if repo_cells else ""
     if days:
         for suffix, mobile in (("", False), ("-mobile", True)):
             art, alt = activity(days, mobile)
             write(f"activity{suffix}.svg", art)
             if not mobile:
-                sections["activity"] = f"## Activity\n\n{picture('activity', alt)}"
+                sections["activity"] = f"## 🔥 Activity\n\n{picture('activity', alt)}"
     else:
         keep |= {"activity.svg", "activity-mobile.svg"}
 

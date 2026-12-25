@@ -1,15 +1,35 @@
 <picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" alt="Yousif Sani, mechatronics engineer in training. A robot arm moves a part between two stations." width="100%"></picture>
 
-I study Mechatronics Engineering at MUET Jamshoro, Pakistan 🇵🇰, and build robots from the CAD model through to the firmware and the vision system. I'm Head of Logistics at the IEEE RAS MUET Student Chapter, a Certified SolidWorks Associate, and currently learning more machine learning and AI. I'm open to collaborations in ML, AI, IoT and embedded systems.
+<p align="center">
+<a href="https://yousifsani.github.io"><img src="https://img.shields.io/badge/portfolio-%23ff9a1f.svg?&style=for-the-badge" alt="portfolio"></a>
+<a href="https://dev.to/yousif_sani_007"><img src="https://img.shields.io/badge/dev.to-%2308090A.svg?&style=for-the-badge&logo=dev.to&logoColor=white" alt="dev.to"></a>
+<a href="https://linkedin.com/in/yousif-sani"><img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"></a>
+<a href="https://www.kaggle.com/yousifsani008"><img src="https://img.shields.io/badge/kaggle-%2344BAE8.svg?&style=for-the-badge&logo=kaggle&logoColor=white" alt="kaggle"></a>
+<a href="https://instagram.com/yousif_sani_007"><img src="https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white" alt="instagram"></a>
+<a href="https://www.youtube.com/@AcademicSpace2003"><img src="https://img.shields.io/badge/youtube-%23EE4831.svg?&style=for-the-badge&logo=youtube&logoColor=white" alt="youtube"></a>
+</p>
 
-Fun fact: I don't always follow the rules, just the efficient ones.
+## 👋 Hi, I'm Yousif
 
-**[Portfolio](https://yousifsani.github.io)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/yousif-sani)** &nbsp;·&nbsp; **[Kaggle](https://www.kaggle.com/yousifsani008)** &nbsp;·&nbsp; **[YouTube](https://www.youtube.com/@AcademicSpace2003)** &nbsp;·&nbsp; **[dev.to](https://dev.to/yousif_sani_007)** &nbsp;·&nbsp; **[Instagram](https://instagram.com/yousif_sani_007)**
+<img align="right" alt="Cartoon of a programmer at a laptop" width="340" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+
+- 🎓 Studying **Mechatronics Engineering** at MUET Jamshoro, Pakistan 🇵🇰
+- 🔧 I build robots from the **CAD model** to the **firmware** and the **vision system**
+- 🏅 **Certified SolidWorks Associate** and Head of Logistics at the **IEEE RAS MUET** Student Chapter
+- 🌱 Currently learning more **Machine Learning** and **AI**
+- 🤝 Open to projects in **ML, AI, IoT and Embedded Systems**
+- ⚡ Fun fact: *I don't always follow the rules, just the efficient ones.*
+
+<br clear="all">
+
+<picture><source media="(max-width: 600px)" srcset="assets/robot-mobile.svg"><img src="assets/robot.svg" alt="A robot typing on a laptop, telling jokes and naming the latest project" width="100%"></picture>
+
+## 📡 Build log
 
 <picture><source media="(max-width: 600px)" srcset="assets/build-log-mobile.svg"><img src="assets/build-log.svg" alt="Totals and latest commits across all public repositories" width="100%"></picture>
 
 <!-- AUTO:machines -->
-## Machines
+## 🤖 Machines
 
 <p>
 <a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/rover"><img src="assets/machine-yusyn-cad-files-rover.svg" alt="Rover, 31 parts" width="270"></a>
@@ -43,8 +63,10 @@ Fun fact: I don't always follow the rules, just the efficient ones.
 </details>
 <!-- /AUTO:machines -->
 
+<img src="assets/duck-chase.svg" alt="A rubber duck chases a rover, then the rover chases the duck back" width="100%">
+
 <!-- AUTO:repos -->
-## Repositories
+## 📦 Repositories
 
 <p>
 <a href="https://github.com/yousifsani/yusyn-cad-files"><img src="assets/repo-yusyn-cad-files.svg" alt="yusyn-cad-files: SOLIDWORKS models built by YUSYN CAD, with their sizes and details. The app itself is not public. They were made with SOLIDWORKS 2026, and older versions cannot open them." width="408"></a>
@@ -58,6 +80,41 @@ Fun fact: I don't always follow the rules, just the efficient ones.
 <!-- AUTO:activity -->
 <!-- /AUTO:activity -->
 
-## Toolbox
+## 🛠️ Languages & Tools
 
-<picture><source media="(max-width: 600px)" srcset="assets/toolbox-mobile.svg"><img src="assets/toolbox.svg" alt="SolidWorks, MATLAB, Arduino, ESP32, Raspberry Pi, C, C++, ROS, Python, OpenCV, YOLO, PyTorch, TensorFlow, Docker, Linux and more" width="100%"></picture>
+<p align="center">
+<img src="https://profilinator.rishav.dev/skills-assets/c-original.svg" height="48" alt="C">
+<img src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" height="48" alt="C++">
+<img src="https://profilinator.rishav.dev/skills-assets/python-original.svg" height="48" alt="Python">
+<img src="https://profilinator.rishav.dev/skills-assets/opencv-icon.svg" height="48" alt="OpenCV">
+<img src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" height="48" alt="Git">
+<img src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" height="48" alt="MySQL">
+<img src="https://profilinator.rishav.dev/skills-assets/arduino.png" height="48" alt="Arduino">
+<img src="https://profilinator.rishav.dev/skills-assets/adobepremierepro.png" height="48" alt="Premiere Pro">
+<img src="https://profilinator.rishav.dev/skills-assets/photoshop-plain.svg" height="48" alt="Photoshop">
+<img src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" height="48" alt="Linux">
+<img src="https://profilinator.rishav.dev/skills-assets/powershell.png" height="48" alt="PowerShell">
+<img src="https://profilinator.rishav.dev/skills-assets/pytorch-icon.svg" height="48" alt="PyTorch">
+<img src="https://profilinator.rishav.dev/skills-assets/tensorflow-icon.svg" height="48" alt="TensorFlow">
+<img src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" height="48" alt="Docker">
+<img src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" height="48" alt="Bash">
+<img src="https://profilinator.rishav.dev/skills-assets/raspberrypi.png" height="48" alt="Raspberry Pi">
+<img src="https://img.icons8.com/?size=100&id=r5Y16PcDkoWI&format=png&color=000000" height="48" alt="MATLAB">
+<img src="https://github.com/user-attachments/assets/3b8e2fac-4f5a-412e-ab5a-579a2c8bec49" height="48" alt="ROS">
+<img src="https://github.com/user-attachments/assets/b8a92814-05ad-4812-91dc-6eff68f1136a" height="48" alt="Kaggle">
+<img src="https://img.icons8.com/?size=100&id=0JUBXbNc9AaZ&format=png&color=000000" height="48" alt="Jupyter">
+<img src="https://github.com/user-attachments/assets/7bb0c07a-9cf3-4694-9172-807147c604d3" height="48" alt="Canva">
+<img src="https://img.icons8.com/?size=100&id=199gSvrFfCIJ&format=png&color=000000" height="48" alt="Anaconda">
+<img src="https://github.com/user-attachments/assets/a3a5f145-9347-43f7-9e72-6593b21be887" height="48" alt="VS Code">
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/GitHub-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/Markdown-%2324292e.svg?&style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
+<img src="https://img.shields.io/badge/SolidWorks-%23d5281f.svg?&style=for-the-badge" alt="SolidWorks">
+<img src="https://img.shields.io/badge/ESP32-%23e7352c.svg?&style=for-the-badge" alt="ESP32">
+<img src="https://img.shields.io/badge/YOLO-%236b3fd4.svg?&style=for-the-badge" alt="YOLO">
+</p>
+
+## ⌨️ Me, five minutes before the demo
+
+<p align="center"><img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW81dDh2aGpiNXRycngybHByemg5aXRrdnQ2MnozY3JmNDVqYTZ3dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ws6T5PN7wHv3cY8xy8/giphy.gif" alt="Person in pixel glasses typing very fast" width="70%"></p>
