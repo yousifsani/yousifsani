@@ -69,7 +69,7 @@
 ## 📦 Repositories
 
 <p>
-<a href="https://github.com/yousifsani/yusyn-cad-files"><img src="assets/repo-yusyn-cad-files.svg" alt="yusyn-cad-files: SOLIDWORKS models built by YUSYN CAD, with their sizes and details. The app itself is not public. They were made with SOLIDWORKS 2026, and older versions cannot open them." width="408"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files"><img src="assets/repo-yusyn-cad-files.svg" alt="yusyn-cad-files: SOLIDWORKS CAD files with full details: laser-cut rover assembly and 18 reference parts" width="408"></a>
 <a href="https://github.com/yousifsani/yousifsani.github.io"><img src="assets/repo-yousifsani-github-io.svg" alt="yousifsani.github.io: My portfolio site: robotics, CAD and computer vision projects." width="408"></a>
 <a href="https://github.com/yousifsani/cad-models"><img src="assets/repo-cad-models.svg" alt="cad-models: A collection of my CAD designs for robotics and mechatronics projects." width="408"></a>
 <a href="https://github.com/yousifsani/basic-python-projects"><img src="assets/repo-basic-python-projects.svg" alt="basic-python-projects: A collection of simple, fun, and beginner-friendly games built using Python. These projects are great for learning the basics of programming, game logic, and improving coding skills." width="408"></a>
@@ -78,6 +78,9 @@
 <!-- /AUTO:repos -->
 
 <!-- AUTO:activity -->
+## 🔥 Activity
+
+<picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" alt="13 contributions in the past year. Current streak 1 days, longest 1 days." width="100%"></picture>
 <!-- /AUTO:activity -->
 
 ## 🛠️ Languages & Tools
