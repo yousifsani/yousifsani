@@ -1,83 +1,63 @@
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW81dDh2aGpiNXRycngybHByemg5aXRrdnQ2MnozY3JmNDVqYTZ3dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ws6T5PN7wHv3cY8xy8/giphy.gif" alt="Coding Banner" width="100%" />
-</div>
+<picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" alt="Yousif Sani, mechatronics engineer in training. A robot arm moves a part between two stations." width="100%"></picture>
 
-<h1 align="center">Hi 👋, I'm Yousif Sani</h1>
-<h3 align="center">A Passionate Mechatronics Engineering Student from Pakistan 🇵🇰</h3>
+I study Mechatronics Engineering at MUET Jamshoro, Pakistan 🇵🇰, and build robots from the CAD model through to the firmware and the vision system. I'm Head of Logistics at the IEEE RAS MUET Student Chapter, a Certified SolidWorks Associate, and currently learning more machine learning and AI. I'm open to collaborations in ML, AI, IoT and embedded systems.
 
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+Fun fact: I don't always follow the rules, just the efficient ones.
 
----
+**[Portfolio](https://yousifsani.github.io)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/yousif-sani)** &nbsp;·&nbsp; **[Kaggle](https://www.kaggle.com/yousifsani008)** &nbsp;·&nbsp; **[YouTube](https://www.youtube.com/@AcademicSpace2003)** &nbsp;·&nbsp; **[dev.to](https://dev.to/yousif_sani_007)** &nbsp;·&nbsp; **[Instagram](https://instagram.com/yousif_sani_007)**
 
-- 🔭 I'm currently working on [Basic Python Projects](https://github.com/yousifsani/basic-python-projects)  
-- 🌱 I'm currently learning **Machine Learning (ML)** and **Artificial Intelligence (AI)**  
-- 🤝 Open to discussions, collaborations, and projects in **ML, AI, IoT, and Embedded Systems**  
-- ⚡ Fun fact: *I don't always follow the rules — just the efficient ones.*
+<picture><source media="(max-width: 600px)" srcset="assets/build-log-mobile.svg"><img src="assets/build-log.svg" alt="Totals and latest commits across all public repositories" width="100%"></picture>
 
----
+<!-- AUTO:machines -->
+## Machines
 
-## 🛠️ Languages & Tools
+<p>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/rover"><img src="assets/machine-yusyn-cad-files-rover.svg" alt="Rover, 31 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/robot-arm"><img src="assets/machine-yusyn-cad-files-robot-arm.svg" alt="Robot arm, 25 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/plotter"><img src="assets/machine-yusyn-cad-files-plotter.svg" alt="XY plotter, 28 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/tracked-robot"><img src="assets/machine-yusyn-cad-files-tracked-robot.svg" alt="Tracked robot, 24 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/indexer"><img src="assets/machine-yusyn-cad-files-indexer.svg" alt="Indexing table, 21 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/scara"><img src="assets/machine-yusyn-cad-files-scara.svg" alt="SCARA robot, 20 parts" width="270"></a>
+</p>
 
-<div align="center">
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/c-original.svg" height="50" alt="C" /></a>
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" height="50" alt="C++" /></a>
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/python-original.svg" height="50" alt="Python" /></a>
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/opencv-icon.svg" height="50" alt="OpenCV" /></a>
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" height="50" alt="Git" /></a>
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" height="50" alt="MySQL" /></a>
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/arduino.png" height="50" alt="Arduino" /></a>
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/adobepremierepro.png" height="50" alt="Premiere Pro" /></a>
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/photoshop-plain.svg" height="50" alt="Photoshop" /></a>
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" height="50" alt="Linux" /></a>
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/powershell.png" height="50" alt="PowerShell" /></a>
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/pytorch-icon.svg" height="50" alt="PyTorch" /></a>
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/tensorflow-icon.svg" height="50" alt="TensorFlow" /></a>
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" height="50" alt="Docker" /></a>
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" height="50" alt="Bash" /></a>
-  <a href="#"><img src="https://profilinator.rishav.dev/skills-assets/raspberrypi.png" height="50" alt="Raspberry Pi" /></a>
-  <a href="#"><img src="https://img.icons8.com/?size=100&id=r5Y16PcDkoWI&format=png&color=000000" height="50" alt="MATLAB" /></a>
-  <a href="#"><img src="https://github.com/user-attachments/assets/3b8e2fac-4f5a-412e-ab5a-579a2c8bec49" height="50" alt="ROS" /></a>
-  <a href="#"><img src="https://github.com/user-attachments/assets/b8a92814-05ad-4812-91dc-6eff68f1136a" height="50" alt="Kaggle" /></a>
-  <a href="#"><img src="https://img.icons8.com/?size=100&id=0JUBXbNc9AaZ&format=png&color=000000" height="50" alt="Jupyter" /></a>
-  <a href="#"><img src="https://github.com/user-attachments/assets/7bb0c07a-9cf3-4694-9172-807147c604d3" height="50" alt="Canva" /></a>
-  <a href="#"><img src="https://img.icons8.com/?size=100&id=199gSvrFfCIJ&format=png&color=000000" height="50" alt="Anaconda" /></a>
-  <a href="#"><img src="https://github.com/user-attachments/assets/74f97d0b-5bb1-4392-b2fa-3d7a59d3da67" height="50" alt="GitHub" /></a>
-  <a href="#"><img src="https://github.com/user-attachments/assets/f3c06369-c64c-4523-941e-84aa46dd2d88" height="50" alt="Markdown" /></a>
-  <a href="#"><img src="https://github.com/user-attachments/assets/a3a5f145-9347-43f7-9e72-6593b21be887" height="50" alt="Additional Tool" /></a>
-</div>
+<details>
+<summary><b>Show 13 more</b></summary>
+<br>
 
----
+<p>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/scissor-lift"><img src="assets/machine-yusyn-cad-files-scissor-lift.svg" alt="Scissor lift, 20 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/delta"><img src="assets/machine-yusyn-cad-files-delta.svg" alt="Delta robot, 19 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/quadcopter"><img src="assets/machine-yusyn-cad-files-quadcopter.svg" alt="Quadcopter, 19 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/solar-tracker"><img src="assets/machine-yusyn-cad-files-solar-tracker.svg" alt="Solar tracker, 19 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/pump"><img src="assets/machine-yusyn-cad-files-pump.svg" alt="Peristaltic pump, 16 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/walker"><img src="assets/machine-yusyn-cad-files-walker.svg" alt="Four-legged robot, 16 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/hexapod"><img src="assets/machine-yusyn-cad-files-hexapod.svg" alt="Six-leg motion platform, 15 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/planetary"><img src="assets/machine-yusyn-cad-files-planetary.svg" alt="Planetary gearbox, 15 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/line-follower"><img src="assets/machine-yusyn-cad-files-line-follower.svg" alt="Line follower robot, 27 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/conveyor"><img src="assets/machine-yusyn-cad-files-conveyor.svg" alt="Mini conveyor, 20 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/gripper"><img src="assets/machine-yusyn-cad-files-gripper.svg" alt="Gripper, 20 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/linear-slide"><img src="assets/machine-yusyn-cad-files-linear-slide.svg" alt="Linear slide, 19 parts" width="270"></a>
+<a href="https://github.com/yousifsani/yusyn-cad-files/tree/main/camera-mount"><img src="assets/machine-yusyn-cad-files-camera-mount.svg" alt="Pan-tilt camera mount, 15 parts" width="270"></a>
+</p>
 
-## 🌐 Connect with Me
+</details>
+<!-- /AUTO:machines -->
 
-<div align="center">
-  <a href="https://github.com/yousifsani"><img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://dev.to/yousif_sani_007"><img src="https://img.shields.io/badge/dev.to-%2308090A.svg?&style=for-the-badge&logo=dev.to&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/yousif-sani"><img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.kaggle.com/yousifsani008"><img src="https://img.shields.io/badge/kaggle-%2344BAE8.svg?&style=for-the-badge&logo=kaggle&logoColor=white" /></a>
-  <a href="https://instagram.com/yousif_sani_007"><img src="https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://www.youtube.com/@AcademicSpace2003"><img src="https://img.shields.io/badge/youtube-%23EE4831.svg?&style=for-the-badge&logo=youtube&logoColor=white" /></a>
-</div>
+<!-- AUTO:repos -->
+## Repositories
 
----
+<p>
+<a href="https://github.com/yousifsani/yusyn-cad-files"><img src="assets/repo-yusyn-cad-files.svg" alt="yusyn-cad-files: SOLIDWORKS models built by YUSYN CAD, with their sizes and details. The app itself is not public. They were made with SOLIDWORKS 2026, and older versions cannot open them." width="408"></a>
+<a href="https://github.com/yousifsani/yousifsani.github.io"><img src="assets/repo-yousifsani-github-io.svg" alt="yousifsani.github.io: My portfolio site: robotics, CAD and computer vision projects." width="408"></a>
+<a href="https://github.com/yousifsani/cad-models"><img src="assets/repo-cad-models.svg" alt="cad-models: A collection of my CAD designs for robotics and mechatronics projects." width="408"></a>
+<a href="https://github.com/yousifsani/basic-python-projects"><img src="assets/repo-basic-python-projects.svg" alt="basic-python-projects: A collection of simple, fun, and beginner-friendly games built using Python. These projects are great for learning the basics of programming, game logic, and improving coding skills." width="408"></a>
+<a href="https://github.com/yousifsani/python_libraries"><img src="assets/repo-python-libraries.svg" alt="python_libraries: NumPy practice notebooks." width="408"></a>
+</p>
+<!-- /AUTO:repos -->
 
-## 📈 GitHub Stats
+<!-- AUTO:activity -->
+<!-- /AUTO:activity -->
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yousifsani&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yousifsani&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yousifsani&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
+## Toolbox
 
----
-
-## 🔥 Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.cyclic.app/graph?username=yousifsani&theme=xcode" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=yousifsani&style=flat-square" alt="Profile Views" />
-</div>
+<picture><source media="(max-width: 600px)" srcset="assets/toolbox-mobile.svg"><img src="assets/toolbox.svg" alt="SolidWorks, MATLAB, Arduino, ESP32, Raspberry Pi, C, C++, ROS, Python, OpenCV, YOLO, PyTorch, TensorFlow, Docker, Linux and more" width="100%"></picture>
