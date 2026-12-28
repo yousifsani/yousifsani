@@ -111,7 +111,7 @@
 <!-- AUTO:activity -->
 ## 🔥 Activity
 
-<picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" alt="18 contributions in the past year. Current streak 2 days, longest 2 days." width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" alt="18 contributions in the past year. Current streak 0 days, longest 2 days." width="100%"></picture>
 <!-- /AUTO:activity -->
 
 ## 🛠️ Languages & Tools
